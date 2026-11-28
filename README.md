@@ -37,7 +37,6 @@ notebooks/
   01_eda_finalpart.ipynb           exploratory data analysis
   02_training.ipynb                model comparison and leakage checks
   03_rule_spectral_pipeline.ipynb  decision tree, spectral routing, and fallback
-documentations/EDA_findings.md     EDA findings and modeling decisions
 presentation/
   EDA.pdf                          first presentation (23 March 2026)
   Spectral Analysis.pdf            final presentation (27 April 2026)
