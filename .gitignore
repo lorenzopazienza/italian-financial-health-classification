@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[oc]
+*.egg-info/
+build/
+dist/
+.venv/
+
+# Course data (not distributed)
+data/
+*.csv
+
+# Generated figures
+figures/
+*.png
+
+# Jupyter and OS
+.ipynb_checkpoints/
+.DS_Store
